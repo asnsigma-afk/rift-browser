@@ -67,8 +67,8 @@ Output goes to `release/`.
 
 ## Platform notes
 
-- **Windows:** `Rift-Setup-<ver>-x64.exe` and `Rift-Setup-<ver>-ia32.exe` (NSIS, per-user install, desktop + Start menu shortcuts), `Rift-Setup-<ver>-x64.msi` (Windows Installer). Unpacked builds are in `release/win-unpacked/Rift.exe` and `release/win-ia32-unpacked/Rift.exe`.
-- **Linux:** `tar.gz` archives can be cross-built on Windows. AppImage and `.deb` need a Linux build host (see `release/` for what this machine produced).
+- **Windows:** `Rift-Setup-2.0.0-x64.exe` and `Rift-Setup-2.0.0-ia32.exe` (NSIS, per-user install, desktop + Start menu shortcuts), `Rift-Setup-2.0.0-x64.msi` (Windows Installer), and `Rift-Setup-2.0.0.exe` (combined x64 + x86 installer). Unpacked builds are in `release/win-unpacked/Rift.exe` and `release/win-ia32-unpacked/Rift.exe`. Builds are unsigned, so Windows SmartScreen warns on first run.
+- **Linux (x64):** `rift-browser-2.0.0.zip` and `rift-browser-2.0.0.tar.gz` archive the ready-to-run `linux-unpacked` folder. AppImage and `.deb` cannot be built reliably on Windows (AppImage needs symlink permission, `.deb` needs Linux tooling). Build them on a Linux host with the `--linux AppImage deb` command above.
 - **Android `.apk`:** not possible with this stack. Electron is a desktop runtime, and the Rift shell, extensions, and engine controls depend on desktop Chromium APIs. A native Android app would be a separate rewrite.
 
 ## Privacy contract (enforced in code)

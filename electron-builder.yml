@@ -37,3 +37,8 @@ nsis:
   installerHeaderIcon: build/icon.ico
   runAfterFinish: true
   deleteAppDataOnUninstall: false
+
+linux:
+  category: Network
+  maintainer: Rift Labs <riftlabs@users.noreply.github.com>
+  synopsis: Privacy-first Chromium desktop browser with local AI

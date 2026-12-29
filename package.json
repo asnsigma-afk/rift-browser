@@ -2,8 +2,11 @@
   "name": "rift-browser",
   "productName": "Rift",
   "version": "2.0.0",
-  "description": "Rift: a colorful, private, local-AI desktop browser for gamers and creators.",
-  "author": "Rift Labs",
+  "description": "Rift 2.0: a colorful, privacy-first Chromium desktop browser for gamers and creators with local AI, ambient audio, and Techy Mode.",
+  "author": {
+    "name": "Rift Labs",
+    "email": "riftlabs@users.noreply.github.com"
+  },
   "license": "MIT",
   "private": true,
   "main": "dist-electron/main/main.js",
@@ -45,5 +48,6 @@
     "esbuild@0.28.2": true,
     "sharp@0.34.5": true,
     "electron-winstaller@5.4.0": true
-  }
+  },
+  "homepage": "https://github.com/asnsigma-afk/rift-browser"
 }
