@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#101627"/>
+      <stop offset="1" stop-color="#06080d"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#e4ff80"/>
+      <stop offset="0.5" stop-color="#c6ff4a"/>
+      <stop offset="1" stop-color="#7dffb2"/>
+    </linearGradient>
+    <linearGradient id="pink" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ff5aa8"/>
+      <stop offset="1" stop-color="#ff2e88"/>
+    </linearGradient>
+    <filter id="glow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="12" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+  <rect x="16" y="16" width="480" height="480" rx="112" fill="url(#bg)"/>
+  <rect x="16" y="16" width="480" height="480" rx="112" fill="none" stroke="#ffffff" stroke-opacity="0.08" stroke-width="4"/>
+  <path d="M64 392 L448 120" stroke="#c6ff4a" stroke-opacity="0.12" stroke-width="2"/>
+  <path d="M92 432 L448 168" stroke="#ff2e88" stroke-opacity="0.18" stroke-width="2"/>
+  <g filter="url(#glow)">
+    <path fill="url(#accent)" d="M116 404 V108 h176 c76 0 126 44 126 108 0 46 -24 82 -68 100 l86 88 h-104 l-70 -76 h-64 v76 z m82 -154 h86 c34 0 54 -18 54 -42 s-20 -40 -54 -40 h-86 z"/>
+    <path fill="url(#pink)" d="M388 72 h68 l-92 116 h-62 z"/>
+  </g>
+</svg>
